@@ -1,0 +1,50 @@
+# =====================================================================
+# Smart Grid Shield - Git Ignore Rules
+# =====================================================================
+
+# Compiled Java class files & build directories
+bin/
+out/
+target/
+*.class
+
+# SQLite Database & Transaction Journals
+# Note: The database is automatically initialized and seeded by DatabaseHelper on first run.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python bytecode & cache (legacy reference scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Operating System specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+[Nn]et[Hh]ood
+[Tt]rash*
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE & Editor configurations
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+scratch/
